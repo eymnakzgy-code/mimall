@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1894 Afyon Lisesi | 130 Yıllık Köklü Eğitim Geleneği</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #b91c1c;
+            --accent: #d4af37;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://r.resimlink.com/WTgaSYsU.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .transition-card {
+            transition: all 0.3s ease;
+        }
+        .transition-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .hidden-page {
+            display: none;
+        }
+        .active-page {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-effect border-b border-slate-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3 cursor-pointer" onclick="showPage('main')">
+                <div class="bg-blue-900 text-white p-2 rounded-lg font-bold">1894</div>
+                <span class="text-xl font-bold text-blue-900 tracking-tight">AFYON LİSESİ</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-widest">
+                <a href="#about" class="hover:text-blue-900 transition">Hakkımızda</a>
+                <a href="#history" class="hover:text-blue-900 transition">Tarihçe</a>
+                <a href="#architecture" class="hover:text-blue-900 transition">Mimari</a>
+                <a href="#alumni" class="hover:text-blue-900 transition">Ünlü Mezunlar</a>
+                <a href="#gallery" class="hover:text-blue-900 transition">Galeri</a>
+            </div>
+            <button onclick="window.open('https://afyonlisesi.meb.k12.tr/', '_blank')" class="bg-blue-900 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-800 transition shadow-lg">
+                Resmi Site
+            </button>
+        </div>
+    </nav>
+
+    <!-- MAIN PAGE CONTENT -->
+    <div id="main-page" class="active-page">
+        <!-- Hero Section -->
+        <section class="hero-gradient h-screen flex items-center justify-center text-center text-white px-6">
+            <div class="max-w-4xl">
+                <h4 class="text-accent uppercase tracking-[0.3em] font-semibold mb-4 animate-bounce">1894 Afyon Lisesi</h4>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">Afyon Lisesi <br>Mekteb-i İdadi-i Mülkisi</h1>
+                <p class="text-xl md:text-2xl font-light mb-8 italic opacity-90">"130 Yıllık Köklü Bir Eğitim Geleneği"</p>
+                <div class="flex flex-col md:flex-row justify-center gap-4">
+                    <span class="bg-white/20 backdrop-blur-md border border-white/30 px-6 py-3 rounded-full font-medium">Türkiye'nin İlk 100 Tarihi Okulu</span>
+                    <span class="bg-blue-900/40 backdrop-blur-md border border-blue-400/30 px-6 py-3 rounded-full font-medium">Ünlülerin Okulu</span>
+                </div>
+                <div class="mt-12">
+                    <a href="#about" class="animate-bounce inline-block">
+                        <i class="fa-solid fa-chevron-down text-3xl"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Summary Section -->
+        <section id="about" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="lg:w-1/2">
+                        <div class="relative">
+                            <img src="https://r.resimlink.com/wL4Fhtk6.jpg" alt="Afyon Lisesi Tarihi Bina" class="rounded-2xl shadow-2xl relative z-10">
+                            <div class="absolute -bottom-6 -right-6 w-full h-full border-4 border-blue-900 rounded-2xl z-0"></div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2">
+                        <h2 class="text-4xl font-bold text-blue-900 mb-6">Hakkımızda</h2>
+                        <div class="space-y-4 text-lg text-slate-700 leading-relaxed">
+                            <p>
+                                Afyon Lisesi, Sultan II. Abdülhamid döneminde <strong>Ağustos 1894'te</strong> Karahisar-ı Sahib Mekteb-i İdadi-i Mülkisi adıyla Afyonkarahisar'da kurulmuştur.
+                            </p>
+                            <p>
+                                Türkiye'nin <strong>ilk 100 tarihi okulu</strong> arasında yer alan kurumumuz, 1923 yılında yapılan İlmiye Encümeni toplantısında "Afyonkarahisar Sultanisi" adını almıştır.
+                            </p>
+                            <p>
+                                2005-2006 eğitim-öğretim yılından itibaren Anadolu Lisesi statüsü kazanan okulumuz, 2014 yılında tarihi eserlerden ve 4 holden oluşan güzel bir <strong>okul müzesine</strong> kavuşmuştur.
+                            </p>
+                        </div>
+                        <button onclick="showPage('history')" class="mt-8 bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all flex items-center group">
+                            Daha Fazla Bilgi
+                            <button onclick="window.location.href='https://ogm.meb.gov.tr/yuz-tarihi-lise/1894-AFYON-LISESI.html'" class="mt-8 bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all flex items-center group">
+    Tarihi 100 lise (İnteraktif Harita)
+</button>
+                            <i class="fa-solid fa-arrow-right ml-3 group-hover:translate-x-2 transition"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="py-20 bg-blue-900 text-white">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center">
+                    <div>
+                        <div class="text-5xl font-bold mb-2">130+</div>
+                        <div class="text-blue-200 uppercase tracking-widest text-sm">Yıllık Deneyim</div>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-bold mb-2 text-accent">2</div>
+                        <div class="text-blue-200 uppercase tracking-widest text-sm">Cumhurbaşkanı Mezun</div>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-bold mb-2">1894</div>
+                        <div class="text-blue-200 uppercase tracking-widest text-sm">Kuruluş Yılı</div>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-bold mb-2">1000+</div>
+                        <div class="text-blue-200 uppercase tracking-widest text-sm">Aktif Öğrenci</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- History Summary -->
+        <style>
+    
+    .timeline-container {
+        position: relative;
+        max-width: 1200px;
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    /* Orta hat (Ağacın Gövdesi) */
+    .timeline-container::before {
+        content: '';
+        position: absolute;
+        width: 4px;
+        background: #1e3a8a; 
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        margin-left: -2px;
+        border-radius: 10px;
+    }
+
+    .timeline-item {
+        padding: 20px 40px;
+        position: relative;
+        background-color: inherit;
+        width: 50%;
+        box-sizing: border-box;
+    }
+
+    /* Dallar üzerindeki noktalar */
+    .timeline-item::after {
+        content: '';
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        right: -10px;
+        background-color: #fff;
+        border: 4px solid hsl(#1e3a8a);
+        top: 40px;
+        border-radius: 50%;
+        z-index: 1;
+    }
+
+    .left { left: 0; text-align: right; }
+    .right { left: 50%; text-align: left; }
+
+    .right::after { left: -10px; }
+
+    .content {
+        padding: 20px;
+        background: #fff;
+        position: relative;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        border-bottom: 4px solid #1e3a8a;
+        transition: 0.3s;
+    }
+
+    .content:hover { transform: scale(1.02); }
+
+    .year-badge {
+        display: inline-block;
+        background: #1e3a8a;
+        color: #fff;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .content h2 {
+        margin: 10px 0;
+        font-family: 'Cinzel', serif;
+        color: #1a1a1a;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        justify-content: inherit;
+    }
+
+    /* Mobil görünüm için düzeltme */
+    @media (max-width: 768px) {
+        .timeline-container::before { left: 31px; }
+        .timeline-item { width: 100%; padding-left: 70px; text-align: left; }
+        .timeline-item::after { left: 21px; }
+        .left { left: 0; }
+        .content h2 { justify-content: flex-start; }
+    }
+</style>
+
+<div class="timeline-container">
+    
+    <!-- 1894 - KURULUŞ -->
+    <div class="timeline-item left">
+        <div class="content">
+            <span class="year-badge">1894</span>
+            <h2>Kuruluş: İdadi Dönemi <i data-lucide="landmark"></i></h2>
+            <p>
+                Afyonkarahisar'ın eğitim tarihindeki en büyük adımı olan okul, Sultan II. Abdülhamid döneminde "Karahisar-ı Sahip Mekteb-i İdadi-i Mülkisi" adıyla eğitim hayatına başladı.
+            </p>
+        </div>
+    </div>
+
+    <!-- 1898 - TAŞ BİNA -->
+    <div class="timeline-item right">
+        <div class="content">
+            <span class="year-badge">1898</span>
+            <h2><i data-lucide="building"></i> Mimari İhtişam</h2>
+            <p>
+                Bugün simgeleşen tarihi taş binanın inşaatı tamamlandı. Kesme taş işçiliği ve devasa pencereleriyle Anadolu'daki Osmanlı eğitim yapılarının en güzel örneklerinden biri oldu.
+            </p>
+        </div>
+    </div>
+
+    <!-- 1905 - SULTANİYE DÖNÜŞÜM -->
+    <div class="timeline-item left">
+        <div class="content">
+            <span class="year-badge">1905</span>
+            <h2>Sultani Derecesi <i data-lucide="award"></i></h2>
+            <p>
+                Başarıları sonucunda statüsü yükseltilerek 7 yıllık "Sultani" seviyesine getirildi. Bu dönemde İç Anadolu ve Ege'nin çekim merkezi haline geldi.
+            </p>
+        </div>
+    </div>
+
+    <!-- 1914 - SEFERBERLİK -->
+    <div class="timeline-item right">
+        <div class="content">
+            <span class="year-badge">1914 - 1918</span>
+            <h2><i data-lucide="shield-off"></i> Savaş ve Fedakarlık</h2>
+            <p>
+                Birinci Dünya Savaşı'nda okulun pek çok öğrencisi ve öğretmeni vatan savunması için cepheye gitti; bu sıralar kahramanlık destanlarına tanıklık etti.
+            </p>
+        </div>
+    </div>
+
+    <!-- 1921 - İŞGAL DÖNEMİ -->
+    <div class="timeline-item left">
+        <div class="content">
+            <span class="year-badge">1921 - 1922</span>
+            <h2>İşgal ve Karargah <i data-lucide="cross"></i></h2>
+            <p>
+                Yunan işgali sırasında bina askeri karargah ve hastane olarak kullanıldı. Zorlu işgal yıllarında eğitim askıya alınsa da okulun ruhu asla sönmedi.
+            </p>
+        </div>
+    </div>
+
+    <!-- 1923 - CUMHURİYET -->
+    <div class="timeline-item right">
+        <div class="content">
+            <span class="year-badge">1923</span>
+            <h2><i data-lucide="flag"></i> Cumhuriyet Işığı</h2>
+            <p>
+                Cumhuriyet'in ilanıyla birlikte modern ve laik eğitimin Afyon'daki kalesi oldu. Yeni müfredat ve karma eğitim hazırlıkları bu binada şekillendi.
+            </p>
+        </div>
+    </div>
+
+    <!-- 1931 - ATATÜRK ZİYARETİ -->
+    <div class="timeline-item left">
+        <div class="content">
+            <span class="year-badge">1931</span>
+            <h2>Atatürk'ün İzinde <i data-lucide="user-check"></i></h2>
+            <p>
+                2 Mart 1931'de Gazi Mustafa Kemal Atatürk okulu ziyaret ederek tarihi kütüphanede incelemelerde bulundu ve öğrencilerle bir araya geldi.
+            </p>
+        </div>
+    </div>
+
+    <!-- 1933 - AFYON LİSESİ İSMİ -->
+    <div class="timeline-item right">
+        <div class="content">
+            <span class="year-badge">1933</span>
+            <h2><i data-lucide="book-open"></i> "Afyon Lisesi"</h2>
+            <p>
+                Okul resmen günümüzdeki "Afyon Lisesi" adını aldı. Bu isim, disiplin ve başarıyla özdeşleşerek ulusal bir marka haline geldi.
+            </p>
+        </div>
+    </div>
+
+    <!-- 1950 - DEVLET ADAMLARI -->
+    <div class="timeline-item left">
+        <div class="content">
+            <span class="year-badge">1950 - 1980</span>
+            <h2>Gurur Tablosu <i data-lucide="graduation-cap"></i></h2>
+            <p>
+                Süleyman Demirel ve Ahmet Necdet Sezer gibi devlet adamlarını yetiştirerek "Cumhurbaşkanları Çıkaran Lise" unvanını kazandı.
+            </p>
+        </div>
+    </div>
+
+    <!-- GÜNÜMÜZ -->
+    <div class="timeline-item right">
+        <div class="content">
+            <span class="year-badge">Günümüz</span>
+            <h2><i data-lucide="history"></i> Asırlık Çınar</h2>
+            <p>
+                130 yılı aşkın köklü geçmişiyle Afyon Lisesi, modern eğitimin ve tarihi mirasın buluşma noktası olmaya devam ediyor.
+            </p>
+        </div>
+    </div>
+
+</div>
+<!-- 1. BÖLÜM: Kütüphane & Arşiv -->
+<section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <div class="inline-block px-4 py-1 bg-blue-100 text-blue-900 rounded-full text-sm font-semibold mb-4">
+                    Tarihi Miras
+                </div>
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">Youtube Tanıtım Videosu</h2>
+                <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                    Okulumuzun tarihi artık elinizin altında tek tıkla videoyu izleyebilirsiniz.
+                </p>
+                <a href="https://youtu.be/PuUuaqBWn7k?si=9pZgVdT-UQTCdliB" class="bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all inline-flex items-center group">
+                    Mimal'i Keşfet
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                </a>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg max-w-[400px] mx-auto">
+    <img src="https://r.resimlink.com/T6fo9EcM.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+        <h5 class="font-bold text-xl">Tanıtım</h5>
+        <p class="text-sm opacity-80">...</p>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="flex-1">
+                <div class="inline-block px-4 py-1 bg-blue-100 text-blue-900 rounded-full text-sm font-semibold mb-4">
+                    Ders...
+                </div>
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">Ders Programları</h2>
+                <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                    Ders Programları
+                </p>
+                <a href="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/dosyalar/2025_09/22111227_sinifdersprogramm.pdf" class="bg-blue-900 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-800 transition-all inline-flex items-center group">
+                    Programları incele
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                </a>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg max-w-[190px] mx-auto">
+    <img src="https://r.resimlink.com/Mf4YPDL.jpg" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+    <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+        <h5 class="font-bold text-xl">Ders Programları</h5>
+        <p class="text-sm opacity-80">...</p>
+    </div>
+</div>
+        </div>
+    </div>
+</section>
+<!-- 2. BÖLÜM: Başarı Duvarı (Wall of Fame) -->
+<section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold text-gray-900">Başarı Duvarımız</h2>
+            <p class="text-gray-500 mt-4 text-lg">Spor ve akademik alanlarda zirveye adını yazdıranlar.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-yellow-100 flex items-center justify-center rounded-lg mb-6">🏆</div>
+                <h3 class="text-xl font-bold mb-3">Akademik Başarılar</h3>
+                <p class="text-gray-600 mb-6">Olimpiyat dereceleri ve proje yarışmalarında elde edilen ulusal başarılar.</p>
+                <a href="https://afyonlisesi.meb.k12.tr/icerikler/2024-yks-gurur-tablomuz_15349089.html" class="text-blue-900 font-bold hover:underline">Detayları Gör →</a>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-blue-100 flex items-center justify-center rounded-lg mb-6">🧑‍💼</div>
+                <h3 class="text-xl font-bold mb-3">Müdürlerimiz</h3>
+                <p class="text-gray-600 mb-6"> Okulumuzun yönetimini başarıyla sağlayan müdürlerimiz. </p>
+                <a href="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/fotograf_galerisi_1162017.html" class="text-blue-900 font-bold hover:underline"> Müdürlerimizi tanı →</a>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                <div class="w-12 h-12 bg-green-100 flex items-center justify-center rounded-lg mb-6">🎓</div>
+                <h3 class="text-xl font-bold mb-3">Mezun Başarıları</h3>
+                <p class="text-gray-600 mb-6">Dünyanın dört bir yanındaki seçkin üniversitelere yerleşen mezunlarımız.</p>
+                <a href="https://afyonlisesi.meb.k12.tr/meb_iys_dosyalar/03/01/964316/dosyalar/2021_10/05214647_Afyon-lisesi-Unluleri-donusturuldu.pdf" class="text-blue-900 font-bold hover:underline">Mezun Listesi →</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 3. BÖLÜM: Eğitim Kadrosu & İdari -->
+<section class="py-16 bg-blue-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+        <div class="mb-8 md:mb-0">
+            <h2 class="text-3xl font-bold mb-4">Eğitim Kadrosu & İdari</h2>
+            <p class="text-blue-100 max-w-xl">
+                Uzman öğretmen kadromuz ve vizyoner yönetim anlayışımızla, öğrencilerimizi sadece sınava değil hayata hazırlıyoruz.
+            </p>
+        </div>
+        <a href="https://afyonlisesi.meb.k12.tr/tema/teskilat.php" class="bg-white text-blue-900 px-10 py-4 rounded-xl font-bold hover:bg-gray-100 transition-all shadow-lg">
+            Yönetim & Kadro
+        </a>
+    </div>
+</section>
+
+<!-- 4. BÖLÜM: İletişim & Lokasyon -->
+<section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 bg-gray-50 p-8 rounded-3xl">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">İletişim & Lokasyon</h2>
+                <div class="space-y-4 mb-8">
+                    <div class="flex items-start">
+                        <span class="font-bold text-blue-900 w-24">Adres:</span>
+                        <span class="text-gray-600"> Dumlupınar Mh, Ordu Bulvarı cad, 03200 Afyonkarahisar Merkez/Afyonkarahisar, Türkiye</span>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="font-bold text-blue-900 w-24">Telefon:</span>
+                        <span class="text-gray-600">+90 (0272) 213 87 71
+</span>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="font-bold text-blue-900 w-24">E-Posta:</span>
+                        <span class="text-gray-600">https://afyonlisesi.meb.k12.tr/</span>
+                    </div>
+                </div>
+                <a href="https://eposta.meb.gov.tr/login" class="inline-block border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-xl font-bold hover:bg-blue-900 hover:text-white transition-all">
+                    MEB İletişim Formunu Aç
+                </a>
+                <a href="https://www.google.com/maps/place/38%C2%B045'27.5%22N+30%C2%B032'27.0%22E/@38.757634,30.540836,19z/data=!4m4!3m3!8m2!3d38.7576335!4d30.5408361?hl=tr-TR&entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" class="inline-block border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-xl font-bold hover:bg-blue-900 hover:text-white transition-all">
+                    Konumunu Gör
+                </a>
+                <a href="https://e-okul.meb.gov.tr/" class="inline-block translate-y-[4px] border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-xl font-bold hover:bg-blue-900 hover:text-white transition-all">
+    E-okul
+</a>
+<a href="https://afyonlisesi.meb.k12.tr/tema/eposta/eposta_gonder.php?CHK=300771264261259258256261271316308305253314256257253323321289276290280274284273284274283&KeepThis=true&width=50&height=75&TB_iframe=true" class="inline-block translate-y-[4px] border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-xl font-bold hover:bg-blue-900 hover:text-white transition-all">
+    E-posta Gönder
+</a>
+<a href="https://afyonlisesi.meb.k12.tr/tema/veli_randevu_edevlet.php" class="inline-block translate-y-[4px] border-2 border-blue-900 text-blue-900 px-8 py-3 rounded-xl font-bold hover:bg-blue-900 hover:text-white transition-all">
+   Okuldan Randevu Al
+</a>
+        </div>
+    </div>
+</section>
+        <!-- Architecture Section -->
+        <section id="architecture" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-blue-900 mb-4">Mimari Özellikler</h2>
+                    <p class="text-lg text-slate-600">1914-1916 yılları arasında inşa edilen tarihi mirasımız</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-12 mb-16">
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200">
+                        <h4 class="text-2xl font-bold text-blue-900 mb-6 flex items-center">
+                            <i class="fa-solid fa-building-columns mr-3 text-accent"></i>
+                            Tarihi Bina İnşaatı
+                        </h4>
+                        <p class="text-slate-700 leading-relaxed mb-4">
+                            Mevcut ana taş binanın inşaatına <strong>19 Mayıs 1914'te</strong> başlanmış ve Birinci Dünya Savaşı sırasında <strong>Ekim 1916'da</strong> tamamlanmıştır.
+                        </p>
+                        <p class="text-slate-700 leading-relaxed">
+                            Bina, doğu-batı yönünde uzun dikdörtgen planlı olup bodrum kat dahil üç katlıdır. Kuzey cephesi ön, güney cephesi arka cephe olup her iki uçta ve ortada çıkıntılar bulunmaktadır.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200">
+                        <h4 class="text-2xl font-bold text-blue-900 mb-6 flex items-center">
+                            <i class="fa-solid fa-palette mr-3 text-accent"></i>
+                            Mimari Tarz
+                        </h4>
+                        <p class="text-slate-700 leading-relaxed">
+                            Neo-klasik tarzda inşa edilen bina, son dönem Türk mimarisinin gelişmelerini yansıtmaktadır. Binanın ön ve yan duvarları Osmanlı çini sanatının en güzel örnekleri olan kıvrık dal, Rumi ve Palmet dekorları ile süslüdür.
+                        </p>
+                        <div class="mt-6 flex flex-wrap gap-3">
+                            <span class="bg-blue-100 text-blue-800 px-4 py-1 rounded-full text-sm font-medium">Kesilmiş Andezit Taş</span>
+                            <span class="bg-blue-100 text-blue-800 px-4 py-1 rounded-full text-sm font-medium">Osmanlı Çinileri</span>
+                            <span class="bg-blue-100 text-blue-800 px-4 py-1 rounded-full text-sm font-medium">Üç Katlı Yapı</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-center p-6 transition-card bg-white rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-landmark text-4xl text-blue-900 mb-4"></i>
+                        <h5 class="font-bold mb-2">Neo-Klasik Mimari</h5>
+                        <p class="text-sm text-slate-500">Türk mimarisinin son dönem en güzel örneklerinden biri.</p>
+                    </div>
+                    <div class="text-center p-6 transition-card bg-white rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-gem text-4xl text-blue-900 mb-4"></i>
+                        <h5 class="font-bold mb-2">Kesilmiş Andezit</h5>
+                        <p class="text-sm text-slate-500">Dayanıklı ve estetik kesilmiş andezit taş işçiliği.</p>
+                    </div>
+                    <div class="text-center p-6 transition-card bg-white rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-layer-group text-4xl text-blue-900 mb-4"></i>
+                        <h5 class="font-bold mb-2">Üç Katlı Yapı</h5>
+                        <p class="text-sm text-slate-500">Bodrum kat dahil üç katlı, işlevsel ve görkemli plan.</p>
+                    </div>
+                    <div class="text-center p-6 transition-card bg-white rounded-2xl shadow-sm border border-slate-100">
+                        <i class="fa-solid fa-wifi text-4xl text-blue-900 mb-4"></i>
+                        <h5 class="font-bold mb-2">Modern Eklentiler</h5>
+                        <p class="text-sm text-slate-500">26 derslik, konferans salonu ve olimpik spor salonu.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Alumni Section -->
+        <section id="alumni" class="py-24 bg-slate-900 text-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="lg:w-1/2">
+                        <h2 class="text-accent uppercase tracking-widest font-semibold mb-4 text-sm">Ünlü Mezunlarımız</h2>
+                        <h3 class="text-4xl md:text-5xl font-bold mb-8">"Ünlülerin Okulu" Olarak Afyon Lisesi</h3>
+                        <p class="text-xl text-slate-300 mb-12 italic leading-relaxed">
+                            Türkiye'ye sayısız değerli isim kazandıran okulumuz, devlet adamlarından sanatçılara kadar geniş bir yelpazede liderler yetiştirmiştir.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-8 mb-12">
+                            <div class="bg-white/10 p-6 rounded-2xl border border-white/20">
+                                <h4 class="font-bold text-xl mb-4 text-accent border-b border-accent/30 pb-2">Cumhurbaşkanlarımız</h4>
+                                <div class="space-y-4">
+                                    <div>
+                                        <p class="font-bold text-white">Süleyman Demirel</p>
+                                        <p class="text-xs text-slate-400">9. Cumhurbaşkanı & 7 Dönem Başbakan</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-white">Ahmet Necdet Sezer</p>
+                                        <p class="text-xs text-slate-400">10. Cumhurbaşkanı & AYM Başkanı</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-white/10 p-6 rounded-2xl border border-white/20">
+                                <h4 class="font-bold text-xl mb-4 text-accent border-b border-accent/30 pb-2">Alanlar</h4>
+                                <ul class="text-sm space-y-2 text-slate-300">
+                                    <li class="flex justify-between"><span>Siyasetçiler</span> <span class="text-white font-bold">Çok Sayıda</span></li>
+                                    <li class="flex justify-between"><span>Akademisyenler</span> <span class="text-white font-bold">Yüzlerce</span></li>
+                                    <li class="flex justify-between"><span>Sanatçılar</span> <span class="text-white font-bold">Birçok</span></li>
+                                    <li class="flex justify-between"><span>Sporcular</span> <span class="text-white font-bold">Onlarca</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2 bg-blue-900/40 p-10 rounded-3xl border border-blue-500/30">
+                        <h4 class="text-2xl font-bold mb-6">130 Yıllık Mükemmellik Geleneği</h4>
+                        <p class="text-slate-300 mb-8 leading-relaxed">
+                            Afyon Lisesi mezunları, siyasetten sanata, bilimden spora birçok alanda Türkiye'nin ve dünyanın önde gelen isimlerini oluşturmaktadır. Okulumuz, yetiştirdiği değerli bireylerle Türk eğitim tarihinde özel bir yere sahiptir.
+                        </p>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="flex items-center space-x-3 bg-white/5 p-4 rounded-xl">
+                                <i class="fa-solid fa-check-circle text-accent"></i>
+                                <span>Liderlik</span>
+                            </div>
+                            <div class="flex items-center space-x-3 bg-white/5 p-4 rounded-xl">
+                                <i class="fa-solid fa-check-circle text-accent"></i>
+                                <span>Bilim</span>
+                            </div>
+                            <div class="flex items-center space-x-3 bg-white/5 p-4 rounded-xl">
+                                <i class="fa-solid fa-check-circle text-accent"></i>
+                                <span>Sanat</span>
+                            </div>
+                            <div class="flex items-center space-x-3 bg-white/5 p-4 rounded-xl">
+                                <i class="fa-solid fa-check-circle text-accent"></i>
+                                <span>Spor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-blue-900 mb-4">Galeri</h2>
+                    <p class="text-lg text-slate-600">Tarihi binamız ve Spor başarılarımız</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://r.resimlink.com/ceF5h6OL.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Tarihi Okul Binası</h5>
+                            <p class="text-sm opacity-80">Neo-klasik mimari örneği</p>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://r.resimlink.com/K5_h7azVJuI.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Oryantring</h5>
+                            <p class="text-sm opacity-80">Okul sporlarımızda oryatring takımımız İl 3.sü</p>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://r.resimlink.com/_sfy1T3M.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Bilek Güreşi</h5>
+                            <p class="text-sm opacity-80">Okulumuz 12.Sınıf öğrencisi Ali Şengül bilek güreşi musabakalarında 75 kiloda il 1. si</p>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://r.resimlink.com/SoY2P-.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Basketbol</h5>
+                            <p class="text-sm opacity-80">Erkek A Basketbol takımımız İl 3.sü</p>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://r.resimlink.com/27Bgwul3ac.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Basketbol</h5>
+                            <p class="text-sm opacity-80">Kız Basketbol takımımız İl 2.si</p>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-2xl aspect-square shadow-lg">
+                        <img src="https://resmim.net/cdn/2025/12/28/w8kDEj.png" class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex flex-col justify-end p-6 text-white">
+                            <h5 class="font-bold text-xl">Kros</h5>
+                            <p class="text-sm opacity-80">Okul sporları kapsamında düzenlenen,
+Genç Erkekler-A kategorisindeki Okullar arası Kros yarışmalarında, Kros Erkek Takımımız İl şampiyonasında İl 2.si </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-16 text-center bg-slate-50 p-12 rounded-3xl border border-slate-200">
+                    <h4 class="text-2xl font-bold text-blue-900 mb-4">Daha Fazla Fotoğraf İçin</h4>
+                    <p class="text-slate-600 mb-8 max-w-2xl mx-auto">Afyon Lisesi'nin tarihi binası, öğrencileri ve etkinliklerinden daha fazla fotoğraf görmek için resmi Instagram sayfamızı ziyaret edebilirsiniz.</p>
+                    <a href="https://www.instagram.com/afyon_lisesi?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="inline-flex items-center space-x-3 bg-gradient-to-r from-purple-600 to-pink-500 text-white px-8 py-3 rounded-full font-bold hover:shadow-xl transition-all">
+                        <i class="fa-brands fa-instagram text-xl"></i>
+                        <span>Instagram Sayfamız</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- HISTORY DETAIL PAGE (HIDDEN BY DEFAULT) -->
+    <div id="history-page" class="hidden-page pt-32 pb-24 bg-slate-50 min-h-screen">
+        <div class="container mx-auto px-6">
+            <!-- Header for Detailed History -->
+            <div class="flex items-center justify-between mb-12 border-b border-slate-300 pb-6">
+                <div class="flex items-center space-x-4">
+                    <img src="https://r.resimlink.com/QS9aJ8b0GrmT.png" alt="MEB Logo" class="h-16">
+                    <div>
+                        <h2 class="text-2xl font-bold text-blue-900">TARİHÎ 100 LİSE</h2>
+                        <p class="text-slate-500 text-sm">(İNTERAKTİF HARİTA)</p>
+                    </div>
+                </div>
+                <button onclick="showPage('main')" class="text-blue-900 font-bold flex items-center hover:underline">
+                    <i class="fa-solid fa-arrow-left mr-2"></i> Ana Sayfaya Dön
+                </button>
+            </div>
+
+            <div class="max-w-5xl mx-auto bg-white p-12 rounded-3xl shadow-2xl space-y-8 text-slate-700 leading-relaxed text-lg">
+                <div class="bg-blue-50 border-l-4 border-blue-900 p-6 italic mb-10">
+                    Okul ile ilgili ilk bilgilere ilk defa “Afyon Rüşdiye Mektebi” adı altında 1912 yılında Servet-i Fünun dergisinde yayınlanan bir yıllıkta rastlanmaktadır. Yıllığın (Salname) kronoloji bölümünde Merkez Rüştiyelerinin Küşatı (açılışı) kısmında okulun kuruluşu Ağustos 1894 olarak belirtilmiştir.
+                </div>
+
+                <p>
+                    Rüştiye sınıfları oluşturulduktan sonra bunların üzerine idâdî sınıfları da açılmıştır. Karahisar-ı Sahip İdâdîsi de Birinci Dünya Savaşı’na kadar içinde rüştiye olmak üzere eğitim ve öğretim görevini sürdürmüştür (1894-1912). Bu dönemde okulun üç rüştiye ve iki idâdî sınıfı bulunmaktaydı. İdâdîlere meslek bölümleri açılmasına karar verildiğinde Afyon’da ancak Ticaret Bölümü açılabilmiş ve bu bölüme pek az öğrenci kaydolabilmiştir.
+                </p>
+
+                <p>
+                    İdâdî’nin ilk binası Mecidiye’de, Paşa Camii karşısında mevcut bulunan Rüştiye Mektebi’nin üst katıydı ve ilk kadrosunda 5 öğretmen ile 3 hademe bulunuyordu. Okulda 61 öğrenci eğitim öğretim görmekteydi. 5 yıllık olan Karahisar-ı Sahip İdâdîsi, daha sonra Mecidiye’deki bu okul binasını bırakarak Yukarı Pazar’daki eski Namık Kemal İlkokulunun binasına taşınmıştır. 1897-1898 öğretim yılında 80 öğrencisi, 1321 tarihli Maarif Salnamesi’nde ise 6 öğretmen ve 92 öğrencisi olduğu görülmektedir.
+                </p>
+
+                <div class="bg-slate-100 p-8 rounded-2xl border-l-4 border-accent">
+                    <h4 class="font-bold text-blue-900 text-xl mb-4">Mevcut Binanın İnşaatı</h4>
+                    <p>
+                        Şimdiki ana taş binanın yapımına 19 Mayıs 1914’te başlanmış ve Ekim 1916’da iki yılı aşkın bir sürede özellikle Birinci Dünya Savaşı’nın bunalımlı devreleri arasında bitirilmiştir. Yapı Türk mimarisinin son gelişmelerini gösteren neo-klasik üsluptadır. Giriş mermer başlıklı basamaklarla döşeli olup, yapının ön ve yan duvarları Osmanlı çini sanatının en güzel örnekleri ile süslüdür. Duvar ise yontma taştandır.
+                    </p>
+                </div>
+
+                <p>
+                    1916 yılından itibaren okul kendi binasında 5 sınıflı idâdî olarak eğitim ve öğretimini sürdürmüştür. 1921-1922 yılında ise 9 sınıflı sultânîye çevrilmiştir. 1923-1926 yılları arasında ilk ve orta kısımlı ortaokul olarak çalışmaya başlamıştır. 1926 yılında artan öğrenci sayısı nedeniyle orta kısımdan ilk kısımlar ayrılmış, boşalan sınıflara pedagoji bölümü eklenmiş ve öğrenim süresi 2 yıl olan pedagojili ortaokul şeklinde eğitim ve öğretim hayatını sürdürmüştür.
+                </p>
+
+                <p>
+                    1929-1930 öğretim yılı döneminde ortaokul, kentin ve çevre ilçelerin artan nüfusu ve duyulan lise ihtiyacını karşılamak amacı ile liseye dönüştürülmüştür. Bu arada pedagoji bölümlerinin sayısı da artırılmıştır. İhtiyacı karşılamak üzere 1931 yılında yatılı öğrenci kabul edilmeye başlanmıştır.
+                </p>
+
+                <p>
+                    Lisenin artan ihtiyacını karşılamak üzere 1937 yılında ana binanın yanındaki yerde Dumlupınar İlkokulu satın alınmış büyük onarımdan geçirilerek, yemekhane kısmı yaptırılmıştır. 1942 yılında yeni binaya eklenti yapılmış, okula yeni dershaneler ve laboratuvarlar kazandırılmıştır.
+                </p>
+
+                <p>
+                    1971-1972 öğretim yılı başlangıcı ile birlikte diğer liselerin çoğunda uygulandığı üzere Fen Deneme Lisesi olarak yeni ders yılına başlamıştır. Aynı yıl ortaokul kısmı resmen kapatılmıştır. 7 Haziran 1994 tarihinde yeni binanın temeli atılmış, yapılan binalar ana bina ile aynı mimariye sahip olup 26 derslik ve laboratuarlar, 300 kişilik konferans salonu ve olimpik ölçülerde kapalı spor salonundan oluşmaktadır.
+                </p>
+
+                <div class="text-center pt-8">
+                    <button onclick="showPage('main')" class="bg-blue-900 text-white px-10 py-4 rounded-xl font-bold hover:bg-blue-800 transition shadow-xl">
+                        Ana Sayfaya Geri Dön
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white pt-20 pb-10">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="bg-white text-slate-900 px-3 py-1 rounded font-bold">1894</div>
+                        <span class="text-2xl font-bold">Afyon Lisesi</span>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed mb-6">
+                        Türkiye'nin en köklü eğitim kurumlarından biri olan Afyon Lisesi, 130 yıldır mükemmellik geleneğini sürdürmektedir.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-900 transition"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/afyon_lisesi?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-900 transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-900 transition"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-6 border-l-4 border-accent pl-3 uppercase tracking-widest text-sm">Hızlı Linkler</h5>
+                    <ul class="space-y-3 text-slate-400">
+                        <li><a href="#about" class="hover:text-white transition">Hakkımızda</a></li>
+                        <li><a href="#history" class="hover:text-white transition">Tarihçe</a></li>
+                        <li><a href="#architecture" class="hover:text-white transition">Mimari</a></li>
+                        <li><a href="#alumni" class="hover:text-white transition">Mezunlarımız</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-6 border-l-4 border-accent pl-3 uppercase tracking-widest text-sm">Kaynaklar</h5>
+                    <ul class="space-y-3 text-slate-400 text-sm">
+                        <li><a href="https://afyonlisesi.meb.k12.tr/" target="_blank" class="hover:text-white flex items-center"><i class="fa-solid fa-link mr-2 text-accent"></i> MEB Resmi Sayfa</a></li>
+                        <li><a href="https://www.instagram.com/afyon_lisesi?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="hover:text-white flex items-center"><i class="fa-solid fa-camera mr-2 text-accent"></i> Instagram</a></li>
+                        <li><a href="https://tr.wikipedia.org/wiki/Afyon_Lisesi" target="_blank" class="hover:text-white flex items-center"><i class="fa-solid fa-book mr-2 text-accent"></i> Vikipedi</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-lg mb-6 border-l-4 border-accent pl-3 uppercase tracking-widest text-sm">İletişim</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-location-dot mt-1 mr-3 text-accent"></i>
+                            <span>Afyonkarahisar, Türkiye</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone mr-3 text-accent"></i>
+                            <span>MEB Resmi İletişim</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-globe mr-3 text-accent"></i>
+                            <span>Resmi Web Sitesi</span>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-phone mr-3 text-accent"></i>
+                            <span>(0272) 213 87 71</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-10 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500">
+                <p>&copy; 2026 Afyon Lisesi. Tüm hakları saklıdır. 1894'ten beri eğitimde mükemmellik.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-white transition">Gizlilik Politikası</a>
+                    <a href="#" class="hover:text-white transition">Kullanım Şartları</a>
+                </div>
+            </div>
+            <div class="mt-8 text-center text-xs text-slate-600">
+                Bu web sitesi Afyon Lisesi'nin tarihi ve mimarisini tanıtmak amacıyla hazırlanmıştır. Made by EA
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function showPage(pageId) {
+            const mainPage = document.getElementById('main-page');
+            const historyPage = document.getElementById('history-page');
+            
+            if (pageId === 'history') {
+                mainPage.classList.remove('active-page');
+                mainPage.classList.add('hidden-page');
+                historyPage.classList.remove('hidden-page');
+                historyPage.classList.add('active-page');
+                window.scrollTo(0, 0);
+            } else {
+                historyPage.classList.remove('active-page');
+                historyPage.classList.add('hidden-page');
+                mainPage.classList.remove('hidden-page');
+                mainPage.classList.add('active-page');
+                window.scrollTo(0, 0);
+            }
+        }
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
